@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+*.egg
+.env
+.venv/
+venv/
+ENV/
+.Python
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Flask / app
+instance/
+*.sqlite3
+*.db
+*.db-journal
+
+# Transcription outputs
+outputs/
+downloads/
+tmp/
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.mp4
+*.mkv
+*.srt
+*.vtt
+*.json
+*.txt
+
+# ffmpeg / yt-dlp caches
+ffmpeg/
+yt-dlp.conf
+.ytdl-*
+.ytdlp-cache/
+.yt-dlp-cache/
